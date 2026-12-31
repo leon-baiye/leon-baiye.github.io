@@ -1,0 +1,56 @@
+.scene {
+  position: absolute;
+  left: 15%;
+  top: 35%;
+  /* display: flex;
+  flex-direction: row;
+  align-content: center;
+  justify-content: center; */
+  /* gap: 1rem;
+  padding: 0.5rem; */
+  width: 5rem;
+  height: 1.5rem;
+  perspective: 300px;
+  pointer-events: auto;
+}
+.cube {
+  position: relative;
+  width: 1rem;
+  height: 1rem;
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease;
+}
+.face {
+  position: absolute;
+  width: 1rem;
+  height: 1rem;
+  background: var(--blue);
+  border: 0;
+}
+.face::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  background: var(--sky);
+  border-radius: 4px;
+}
+.front {transform: rotateY(0deg) translateZ(0.5rem);}
+.back {transform: rotateY(180deg) translateZ(0.5rem);}
+.right {transform: rotateY(90deg) translateZ(0.5rem);}
+.left {transform: rotateY(-90deg) translateZ(0.5rem);}
+.top {transform: rotateX(90deg) translateZ(0.5rem);}
+.bottom {transform: rotateX(-90deg) translateZ(0.5rem);}
+.c1 {
+  left: 0%; top: 12%;
+  transform: rotateX(-20deg) rotateY(30deg);
+}
+.c1:hover {
+  transform: rotateX(160deg) rotateY(30deg);
+}
+.c2 {
+  left: 50%; top: 0%;
+  transform: rotateX(-20deg) rotateY(-50deg);
+}
+.c2:hover {
+  transform: rotateX(40deg) rotateY(94deg);
+}
